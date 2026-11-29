@@ -4,11 +4,11 @@ using System.Globalization;
 public class Atividade
 {
 
-    private string _nomedaatividade;
+    protected string _nomedaatividade;
 
     private string _descricao;
 
-    private int _duracao;
+    protected int _duracao;
 
 
     public Atividade(string nomedaatividade, string descricao, int duracao)
@@ -59,7 +59,7 @@ public class Atividade
             Console.Write("\b"); // Move o cursor para trás para sobrescrever o símbolo
         }
 
-        ExibirProgresso(5);
+
    
     }
 

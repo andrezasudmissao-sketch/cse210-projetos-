@@ -1,5 +1,6 @@
 
  using System.Runtime.CompilerServices;
+
 public AtividadeDeListagem: Atividade
 
 
@@ -8,7 +9,8 @@ public AtividadeDeListagem: Atividade
 
   private List<perguntas> _perguntas = new List<perguntas>();
 
-  public string AtividadeDeListagem()
+  public string AtividadeDeListagem(string nomedaatividade, string descricao, int duracao)
+   :base(nomedaatividade, descricao, duracao) 
  {
     
  }
@@ -18,11 +20,11 @@ public AtividadeDeListagem: Atividade
     
  }
 
-public void ObterPerguntasAleatoria()
+ public void ObterPerguntasAleatoria()
  {
     
  }
-public List<perguntas> ObterListaDoUsuario()
+ public List<string> ObterListaDoUsuario()
  {
     
  }
