@@ -22,18 +22,18 @@ class Program
            atividade.Executar();
             }
 
-   if (opcao == "2")
+   else if (opcao == "2")
             {
              AtividadeDeReflexao atividade = new AtividadeDeReflexao("Reflexão", "Esta atividade ajudará você a refletir sobre momentos da sua vida em que você demonstrou força e resiliência. Isso ajudará você a reconhecer o poder que você tem e como pode usá-lo em outros aspectos da sua vida.", 0); 
              atividade.Executar();
             }
-    if (opcao == "3")
+    else if (opcao == "3")
             {
             AtividadeDeListagem atividade = new AtividadeDeListagem("Listagem", "Esta atividade ajudará você a refletir sobre as coisas boas da sua vida, fazendo com que você liste o máximo de coisas que puder em uma determinada área.", 0); 
             atividade.Executar();
             }
 
-   if (opcao == "4")
+   else if (opcao == "4")
            {
     Console.WriteLine("A atividade foi encerrada");
     break;
