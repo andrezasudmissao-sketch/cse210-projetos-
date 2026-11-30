@@ -7,17 +7,45 @@ class Program
      while(true)
      {
 
-        string opcao = Console.ReadLine();
-
-        Console.WriteLine("Escolha uma opção:");
+            Console.WriteLine("Escolha uma opção:");  //Mostrar menu
             Console.WriteLine("1. Executa Respiração.");
             Console.WriteLine("2. Executar Reflexão.");
             Console.WriteLine("3. Executar Listagem");
             Console.WriteLine("4. Encerra");
-     }
 
-     //Ainda vou terminar!!
+             string opcao = Console.ReadLine(); // Ler opção
+     
+
+     if (opcao == "1")   //escolher 
+            {
+           AtividadeDeRespiracao atividade = new AtividadeDeRespiracao("Respiração", "Esta atividade ajudará você a relaxar, inspirando e expirando lentamente. Limpe sua mente e concentre-se na sua respiração.", 0); 
+           atividade.Executar();
+            }
+
+   if (opcao == "2")
+            {
+             AtividadeDeReflexao atividade = new AtividadeDeReflexao("Reflexão", "Esta atividade ajudará você a refletir sobre momentos da sua vida em que você demonstrou força e resiliência. Isso ajudará você a reconhecer o poder que você tem e como pode usá-lo em outros aspectos da sua vida.", 0); 
+             atividade.Executar();
+            }
+    if (opcao == "3")
+            {
+            AtividadeDeListagem atividade = new AtividadeDeListagem("Listagem", "Esta atividade ajudará você a refletir sobre as coisas boas da sua vida, fazendo com que você liste o máximo de coisas que puder em uma determinada área.", 0); 
+            atividade.Executar();
+            }
+
+   if (opcao == "4")
+           {
+    Console.WriteLine("A atividade foi encerrada");
+    break;
+           }
+            
+    else
+            {
+               Console.WriteLine("A atividade foi encerrada");
+            }
+   
      
         
     }
+}
 }

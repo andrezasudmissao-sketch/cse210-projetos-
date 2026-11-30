@@ -11,7 +11,11 @@ public class AtividadeDeRespiracao : Atividade
     }
 
     public void Executar()
+
     {
+
+      ObterMensagemInicial();
+      
       int TempoDecorrido = 0;
     
        while (TempoDecorrido < _duracao){ //while já vai fazer o loop, não preciso escrever o ciclo mais de uma vez. 
