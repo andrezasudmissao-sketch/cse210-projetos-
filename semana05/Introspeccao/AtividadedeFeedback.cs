@@ -26,7 +26,7 @@ public class AtividadeDeFeedback : Atividade
          ExibirContagemRegressiva(5); 
          _Recomendar = Console.ReadLine(); 
 
-         Console.WriteLine("Obrigada por tirar um tempo para deixar seu Feedback. Ficamos muito felizes.");
+         Console.WriteLine($"Obrigada por tirar um tempo para deixar seu comentário: {_Comentario}. \n Ficamos muito felizes. Sua Recomendação foi: {_Recomendar}. \n Agradecemos por isso também.");
 
         ExibirMensagemFinal();
       
