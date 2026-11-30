@@ -34,6 +34,12 @@ class Program
             }
 
    else if (opcao == "4")
+            {
+                AtividadeDeFeedback atividade = new AtividadeDeFeedback("Feedback", "Esta atividade ajudará você a registrar suas impressões sobre as atividades realizadas e fornecer sugestões para torná-las ainda melhores.", 0);
+                atividade.Executar();
+            }
+
+   else if (opcao == "5")
            {
     Console.WriteLine("A atividade foi encerrada");
     break;
