@@ -25,7 +25,7 @@ public class AtividadeDeListagem: Atividade
 
     ObterMensagemInicial(); // Mostra nome, descrição e pede a duração
 
-    Console.WriteLine(ObterPerguntasAleatoria); // Mostra um prompt aleatório
+    ObterPerguntasAleatoria(); // Mostra um prompt aleatório
 
     ExibirContagemRegressiva(5); // Dá alguns segundos para o usuário pensar
 
