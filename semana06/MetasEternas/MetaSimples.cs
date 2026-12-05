@@ -3,24 +3,23 @@ public class MetaSimples : Meta
 {
     protected bool _estaConcluida;
 
-    public MetaSimples(string nome, string discricao, int pontos)
+    public MetaSimples(string nome, string descricao, int pontos)  : base(nome, descricao, pontos)
     {
-    
+        _estaConcluida = false;
     }
 
-      public void RegistrarEvento()
+      public override void RegistrarEvento()
     {
-        
+        _estaConcluida = true;
     }
 
-    public bool EstaConcluida()
+    public override bool EstaConcluida()
     {
-        
+        return _estaConcluida;
     }
 
-    public string ObterRepresentacaoEmTexto()
-
+    public override string ObterRepresentacaoEmTexto()
     {
-        
+        return $"{_nome} {_descricao} {_estaConcluida} {_pontos}";
     }
 }

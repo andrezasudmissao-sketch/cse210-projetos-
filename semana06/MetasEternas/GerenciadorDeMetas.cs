@@ -9,7 +9,7 @@ public class GerenciadorDeMetas
 
     public GerenciadorDeMetas()
     {
-        
+        _pontos = 0;
     }
 
     public void Iniciar()
@@ -19,7 +19,7 @@ public class GerenciadorDeMetas
 
     public void ExibirInformacaoDoJogador()
     {
-        
+        Console.WriteLine($"Pontos: {_pontos}");
     }
 
     public void ListaDoNomesDasMetas()

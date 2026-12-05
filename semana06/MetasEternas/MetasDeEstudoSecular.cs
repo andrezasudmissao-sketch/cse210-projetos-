@@ -3,22 +3,23 @@ public class MetaDeEstudoSecular : Meta
 {
     protected bool _estaConcluida;
 
-    public class MetaDeEstudoSecular(string nome, string discricao, int pontos)
+    public MetaDeEstudoSecular(string nome, string descricao, int pontos) : base(nome, descricao, pontos)
+    {
+        _estaConcluida = false;
+    }
+
+      public override void RegistrarEvento()
     {
        
     }
 
-      public void RegistrarEvento()
+    public override bool EstaConcluida()
     {
-        
+         _estaConcluida = true;
+        return _estaConcluida;
     }
 
-    public bool EstaConcluida()
-    {
-        
-    }
-
-    public string ObterRepresentacaoEmTexto()
+    public override string ObterRepresentacaoEmTexto()
 
     {
         

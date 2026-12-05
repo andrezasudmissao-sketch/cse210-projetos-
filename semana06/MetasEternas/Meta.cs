@@ -1,37 +1,49 @@
 
-public class Meta 
+public abstract class Meta 
 
 {
-    private string _nome;
+    protected string _nome;
 
-    private string _descricao;
+    protected string _descricao;
 
-    private int _pontos;
+    protected int _pontos;
 
-    public Meta(string nome, string descricao, int pontos)
+    public Meta(string nome, string descricao, int pontos) 
     {
         _nome = nome;
         _descricao = descricao;
         _pontos = pontos;
     }
 
-    public void RegistrarEvento()
+    public abstract void RegistrarEvento(); //método abstrato → não possui implementação na classe base, mas deve ser implementado nas classes derivadas. Sem {}.
+    
+
+    public abstract bool EstaConcluida();
+    
+    public virtual string ObterDetalhesEmTexto()
     {
-        
+      
+    string status;
+
+    if (EstaConcluida())
+    {
+        status = "[x]"; //ou "[concluída]"
+    }
+    else
+    {
+        status = "[ ]"; //ou "[não concluída]"
     }
 
-    public bool EstaConcluida()
-    {
-        
+    return $"{_nome} {_descricao} {status}";
     }
-    public string ObterDetalheEmTexto()
-    {
-        
-    }
+    
+    
 
-    public string ObterRepresentacaoEmTexto()
-
-    {
-        
-    }
+    public abstract string ObterRepresentacaoEmTexto();
+    
+   
 }
+
+//private → somente a própria classe.
+//protected → a própria classe e suas classes derivadas.
+//public → qualquer lugar.

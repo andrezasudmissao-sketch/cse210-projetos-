@@ -4,6 +4,10 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Olá, Mundo! Este é o Projeto MetasEternas.");
+        Meta meta = new MetaSimples("Aprender C#", "Estudar os conceitos básicos de C#", 100);
+        meta.RegistrarEvento();
+
+        
+        
     }
 }

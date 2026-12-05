@@ -1,36 +1,39 @@
 
 public class MetaDeListaDeTarefas : Meta
 {
-    protected int _concluida;
+    protected int _concluidas;
 
     protected int _total;
 
     protected int _bonus;
 
-      public MetaDeListaDeTarefas(, int concluida, int total, int bonus)
+      public MetaDeListaDeTarefas(string nome, string descricao, int pontos, int total, int bonus)  : base(nome, descricao, pontos)
     {
-       _concluida = concluida;
-       _total = total;                           //_total → atributo (campo) da classe. total → parâmetro recebido pelo construtor.
-       _bonus = bonus
+       _concluidas = 0;  //Construtor inicializando _concluidas = 0.
+       _total = total;
+       _bonus = bonus;
     }
 
-    public void RegistrarEvento()
+    public override void RegistrarEvento()
     {
-        
+        if (_concluidas < _total)
+        {
+            _concluidas++;
+        }
     }
 
-    public bool EstaConcluida()
+    public override bool EstaConcluida()
     {
-        
+        return _concluidas >= _total;
     }
-    public string ObterDetalheEmTexto()
+    public override string ObterDetalhesEmTexto()
     {
-        
+        return $"{_nome} {_descricao} ({_concluidas}/{_total}) {_pontos}";
     }
 
-    public string ObterRepresentacaoEmTexto()
+    public override string ObterRepresentacaoEmTexto()
 
     {
-        
+        return $"{_nome} {_descricao} {_pontos} {_concluidas}/{_total} {_bonus}";
     }
 }
